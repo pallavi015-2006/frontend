@@ -1,0 +1,7 @@
+git --version
+start the repo -: git init
+git status
+Add and commitgit
+git add filename or 
+git addgit commit -m"frontend"
+check the history->: git log

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .responsive {
+    padding: 50px;
+    font-size: 35px;
+}
+
+/* Mobile: up to 600px */
+@media (max-width: 600px) {
+    .responsive {
+        background-color: green;
+        font-size: 15px;
+    }
+}
+
+/* Tablet: 601px to 1024px */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .responsive {
+        background-color: brown;
+        color: bisque;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <h1>responsive</h1>
+    <div class="responsive">
+        this is a responsive website
+    </div>
+    
+</body>
+</html>
